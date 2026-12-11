@@ -366,16 +366,6 @@
       height: 100%;
       object-fit: cover;
     }
-    .project-figure--fade::after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      height: 30%;
-      background: linear-gradient(to bottom, transparent, var(--bg));
-      pointer-events: none;
-    }
 
     .project-figure-block {
       display: flex;
@@ -395,17 +385,11 @@
     }
     .project-two-col > * { flex: 1; min-width: 0; }
 
-    .project-figure--fade { position: relative; }
-    .project-figure--fade::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 18%;
-      border-radius: 0 0 8px 8px;
-      background: linear-gradient(to bottom, rgba(218,218,218,0) 0%, rgba(218,218,218,0.013) 8.1%, rgba(218,218,218,0.049) 15.5%, rgba(218,218,218,0.104) 22.5%, rgba(218,218,218,0.175) 29%, rgba(218,218,218,0.259) 35.3%, rgba(218,218,218,0.352) 41.2%, rgba(218,218,218,0.45) 47.1%, rgba(218,218,218,0.55) 52.9%, rgba(218,218,218,0.648) 58.8%, rgba(218,218,218,0.741) 64.7%, rgba(218,218,218,0.825) 71%, rgba(218,218,218,0.896) 77.5%, rgba(218,218,218,0.951) 84.5%, rgba(218,218,218,0.987) 91.9%, #dadada 100%);
-      pointer-events: none;
+    /* Fade the image itself: an overlay leaves a dark hairline at the bottom edge */
+    .project-figure--fade { background: #dadada; }
+    .project-figure--fade img {
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 82%, rgba(0,0,0,0.987) 83.46%, rgba(0,0,0,0.951) 84.79%, rgba(0,0,0,0.896) 86.05%, rgba(0,0,0,0.825) 87.22%, rgba(0,0,0,0.741) 88.35%, rgba(0,0,0,0.648) 89.42%, rgba(0,0,0,0.55) 90.48%, rgba(0,0,0,0.45) 91.52%, rgba(0,0,0,0.352) 92.58%, rgba(0,0,0,0.259) 93.65%, rgba(0,0,0,0.175) 94.78%, rgba(0,0,0,0.104) 95.95%, rgba(0,0,0,0.049) 97.21%, rgba(0,0,0,0.013) 98.54%, rgba(0,0,0,0) 100%);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 82%, rgba(0,0,0,0.987) 83.46%, rgba(0,0,0,0.951) 84.79%, rgba(0,0,0,0.896) 86.05%, rgba(0,0,0,0.825) 87.22%, rgba(0,0,0,0.741) 88.35%, rgba(0,0,0,0.648) 89.42%, rgba(0,0,0,0.55) 90.48%, rgba(0,0,0,0.45) 91.52%, rgba(0,0,0,0.352) 92.58%, rgba(0,0,0,0.259) 93.65%, rgba(0,0,0,0.175) 94.78%, rgba(0,0,0,0.104) 95.95%, rgba(0,0,0,0.049) 97.21%, rgba(0,0,0,0.013) 98.54%, rgba(0,0,0,0) 100%);
     }
 
     .ba {
